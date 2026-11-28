@@ -2,6 +2,8 @@
 
 A Spicetify extension that takes the Canvas of the song you're playing beyond the side panel: to your home page and to the top of its album or playlist.
 
+⭐ If you like Canvas Everywhere, a star on GitHub helps a lot: it's how other people find it.
+
 ![A Canvas playing at the top of a playlist](https://raw.githubusercontent.com/SrPictus/canvas-everywhere/main/screenshots/playlist.png)
 
 | Home | Album |
